@@ -19,3 +19,12 @@
 | F-PRICING-005 | 장바구니 단가 = 상세 회원가 | catalog/shop_views.py:cart_view | test_c1_* | 문제 2 C1 |
 | F-PRICING-006 | 설정만 바꾸면 다섯 화면이 따라간다 | catalog/templatetags/member.py, shop_views.py, header_extra.html(공용) | test_g1_all_screens_* | 문제 2 G1 |
 | F-PRICING-007 | 할인율은 설정 한 곳에서만 | catalog/templatetags/member.py | test_g2_* | 문제 2 G2 |
+| F-PICKUP-001 | 규칙을 지킨 예약 접수 · 저장 | reservations/views.py:reservation_new | test_ok_* | 문제 3 OK |
+| F-PICKUP-002 | 영업시간, 마감 30분 전까지 | reservations/views.py:reservation_new | test_rp2_* | 문제 3 RP2 |
+| F-PICKUP-003 | 2시간 뒤부터 | reservations/views.py:reservation_new | test_rp3_* | 문제 3 RP3 |
+| F-PICKUP-004 | 7일 이내 | reservations/views.py:reservation_new | test_rp4_* | 문제 3 RP4 |
+| F-PICKUP-005 | 한 번에 1~10개 | reservations/views.py:reservation_new | test_rp5_* | 문제 3 RP5 |
+| F-PICKUP-006 | 같은 시각 예약의 하루 한도 | reservations/views.py:reservation_new | test_rp6_* | 문제 3 RP6 |
+| F-PICKUP-007 | 안내 우선순위 | reservations/views.py:reservation_new | test_prio_* | 문제 3 PRIO |
+| F-PICKUP-008 | 휴무 요일 판단 | reservations/views.py:reservation_new | test_c1_* | 문제 3 C1 |
+| F-PICKUP-009 | 하루 한도는 그날 합계 | reservations/views.py:reservation_new | test_c2_* | 문제 3 C2 |
